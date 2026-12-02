@@ -5,14 +5,8 @@ Je construis des applications de bout en bout, du recueil du besoin jusqu'à la 
 
 J'ai développé des outils utilisés au quotidien chez **VINCI Energies**, **OCP**, **Amorino** et **ALTEN**.
 
-📍 Disponible pour un CDI partout en France
 
-## Stack
 
-**IA / Data** : Python, TensorFlow, Scikit-learn, OpenCV, YOLOv8, Pandas, Power BI
-**Back-end** : C#, .NET Core, Java, Spring Boot, Django
-**Front-end** : Angular, React
-**Cloud / DevOps** : Azure, Docker, CI/CD, SQL Server
 
 ## Projets à voir
 
@@ -24,4 +18,4 @@ J'ai développé des outils utilisés au quotidien chez **VINCI Energies**, **OC
 
 ## Me trouver
 
-[Portfolio](https://ahmedbourazza.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/ahmed-bourazza-06618b244/) · [CV](https://ahmedbourazza.github.io/CV-Ahmed-Bourazza.pdf)
+[Portfolio](https://ahmedbourazza.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/ahmed-bourazza-06618b244/) 
