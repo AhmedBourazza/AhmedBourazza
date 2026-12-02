@@ -15,14 +15,6 @@ Chaque réplique est corrigée au stylo rouge, on peut **appeler son partenaire 
 
 **[▶ Essayer la démo en ligne](https://replique-jf4q.onrender.com/)** (sans inscription, première ouverture ≈ 1 min) · [Code source](https://github.com/AhmedBourazza/coach-langues)
 
-<p align="center">
-  <img src="images/replique-accueil.jpg" alt="Page d'accueil de Réplique" width="100%">
-</p>
-<p align="center">
-  <img src="images/replique-scene.jpg" alt="Une scène au restaurant avec les corrections au stylo rouge et le carnet de mots" width="49%">
-  <img src="images/replique-scenes.jpg" alt="Les huit scènes, du niveau A1 à B2" width="49%">
-</p>
-
 `ASP.NET Core 9` `Angular 20` `PostgreSQL` `Gemini Live` `WebSockets` `Docker` `GitHub Actions`
 
 ## Projets à voir
